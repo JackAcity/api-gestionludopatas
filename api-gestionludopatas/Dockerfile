@@ -1,7 +1,7 @@
 # Fase 1 (spec despliegue-docker) — build multi-stage, mismo criterio de endurecimiento
 # que reto_tecnico_backend_senior (C14): usuario no root, imagen runtime mínima.
 
-FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:e1fc6e423f543119c406d24e2e687d67c569f18f04a37a8b0005d80ad0dcee80 AS build
+FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:e1ffd2a92ae84c1291bc1b6887501f8af98e6331e7af6d4c8d37168c5e87a64c AS build
 WORKDIR /src
 COPY src/GestionLudopatas.Api/GestionLudopatas.Api.csproj src/GestionLudopatas.Api/
 RUN dotnet restore src/GestionLudopatas.Api/GestionLudopatas.Api.csproj
